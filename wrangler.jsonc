@@ -1,0 +1,9 @@
+{
+  "name": "andykreed",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    // The repo root is the site. .assetsignore lists the files that get published.
+    "directory": "."
+  }
+}
